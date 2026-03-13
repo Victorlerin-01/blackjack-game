@@ -1,0 +1,40 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="build15.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+
+    <form class="player-form">
+        <h1>Welcome Player!</h1>
+        <h2>Tell me if you break anything 🌚</h2>
+        <label>Enter your name: </label>
+        <input type="text" id="player-name" pattern="[A-Za-z\s]+" maxlength="15"
+            placeholder="letters only (in 15 characters)" title="Please enter letters only" required>
+        <br>
+        <label>Enter your chips (in $): </label>
+        <input type="text" inputmode="numeric" pattern="[0-9]{0,5}" title="Maximum 3 digits allowed" id="player-chips"
+            placeholder="numbers only (in 3 digits)" maxlength="3" required>
+        <br>
+        <button type="submit">Start Game</button>
+    </form>
+
+    <div id="game-container">
+        <h1>Blackjack</h1>
+        <p id="message-el">Want to play a round?</p>
+        <p id="lucky"></p>
+        <p id="cards-el">Cards:</p>
+        <p id="sum-el">Sum:</p>
+        <button id="start-game">START GAME</button>
+        <button id="new-card">NEW CARD</button>
+        <p id="player-el"></p>
+        <p id="broke-msg">Note, a game deduct $50 chips from your accounnt and you get $150 if you win a game</p>
+        <button id="borrow">BORROW $500</button>
+        <script src="build15.js"></script>
+    </div>
+</body>
+
+</html>
